@@ -1,5 +1,4 @@
-Welcome to the Proyecto-Scrabble wiki!
-Descripcion del problema
+Descripción del problema
 Scrabble es un juego de mesa en el cual cada jugador intenta ganar más puntos mediante la
 construcción de palabras sobre un tablero de 15x15 casillas. Las palabras pueden formarse horizontal
 o verticalmente y se pueden cruzar siempre y cuando aparezcan en el diccionario estándar.
