@@ -1,0 +1,1 @@
+![digArqu](https://user-images.githubusercontent.com/22160415/55590152-54b79280-56ef-11e9-8bbd-a628eda5c006.jpeg)
