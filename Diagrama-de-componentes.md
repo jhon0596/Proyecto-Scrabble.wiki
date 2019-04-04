@@ -1,1 +1,1 @@
-![](https://www.lucidchart.com/publicSegments/view/d45b9b7a-00c6-42fd-a209-e06badbf0407/image.png)
+![](https://github.com/jhon0596/Proyecto-Scrabble/blob/master/Diagramas/Diagrama%20de%20componentes.png)
